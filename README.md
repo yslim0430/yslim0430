@@ -1,16 +1,25 @@
-## Hi there 👋
+# About Me
 
-<!--
-**yslim0430/yslim0430** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Dongguk University | Electronic & Electrical Engineering
+- Interested in Embedded Systems and System Software
+- Programming Languages: C/C++, Python (Basic)
+- Currently learning: STM32, Linux
+- Preparing to learn: ROS 2
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Gene Sequence Matching Algorithm
+- Greedy Algorithm implementation
+- Algorithm performance analysis
+- [Repository](https://github.com/yslim0430/Algorithm_2026)
+
+### SIC/XE Assembler
+- Two-pass assembler implementation
+- Addressing modes and object code generation
+- C programming in a Linux environment
+- [Repository](https://github.com/yslim0430/System_software)
+
+## Study
+
+- [Algorithm Problem Solving](https://github.com/yslim0430/backjoon)
+- [C/C++ Programming Practice](https://github.com/yslim0430/C-express)
